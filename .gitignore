@@ -1,0 +1,12 @@
+__pycache__/
+*.sqlt
+*.sqlite
+*.db
+*.log
+.DS_Store
+.venv
+venv/
+env/
+.env
+*.png
+report.md
