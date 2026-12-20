@@ -1,5 +1,7 @@
 # FAANG Stock Rotation Strategy Backtest
 
+> **Interactive showcase & video walkthrough:** [akashdesai.dev/#faang](https://akashdesai.dev/#faang) — part of [Akash Desai's living archive](https://akashdesai.dev).
+
 This project backtests a "whacky" investment strategy: **Rotating 100% of the portfolio annually into the worst-performing FAANG stock of the previous year.**
 
 ## Period
